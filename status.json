@@ -1,6 +1,6 @@
 {
- "updated": "23.12.2026 13:45",
- "fetched": "2026-12-23T12:48:21Z",
+ "updated": "23.12.2026 20:15",
+ "fetched": "2026-12-23T19:23:16Z",
  "open": "08:30",
  "close": "15:30",
  "source": "https://www.jasna.sk/en/resort/resort-info/lifts-and-slopes",
@@ -41,7 +41,7 @@
   "13a": true,
   "14": true,
   "15": true,
-  "1a": false,
+  "1a": true,
   "1b": false,
   "2": true,
   "2a": true,
@@ -62,11 +62,11 @@
   "36a": false,
   "5": true,
   "5a": true,
-  "5b": false,
+  "5b": true,
   "6": false,
-  "7": false,
-  "7a": false,
+  "7": true,
+  "7a": true,
   "7b": false,
-  "8": false
+  "8": true
  }
 }
