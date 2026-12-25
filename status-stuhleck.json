@@ -1,6 +1,6 @@
 {
- "updated": "24.12.2026 20:19",
- "fetched": "2026-12-24T19:19:01Z",
+ "updated": "25.12.2026 13:45",
+ "fetched": "2026-12-25T12:45:16Z",
  "open": "08:30",
  "close": "16:00",
  "source": "https://www.stuhleck.at/en/skiregion/aktuell/sesselbahnen-and-lifte",
@@ -15,7 +15,7 @@
   "H": false,
   "K": false,
   "L": true,
-  "M": true
+  "M": false
  },
  "runs": {
   "1": true,
